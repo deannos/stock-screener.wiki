@@ -19,5 +19,5 @@
 - [Deployment](./Deployment)
 
 ## 🚀 Growth
-- [Future Enhancements](./Future-Enhancements)
+- [Future Enhancement](./Future-Enhancement)
 
