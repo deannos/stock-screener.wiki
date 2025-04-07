@@ -15,7 +15,7 @@
 
 ## ⚙️ Development
 - [Project Structure](./Project-Structure)
-- [Setup & Installation](.Setup & Installation)
+- [Setup & Installation](./Setup & Installation)
 - [Deployment](./Deployment)
 
 ## 🚀 Growth
